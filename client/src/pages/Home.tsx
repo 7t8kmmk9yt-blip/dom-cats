@@ -990,6 +990,14 @@ export default function Home() {
                   <a href="./guide.pdf" download className="hover:text-cream">
                     PDF-гайд
                   </a>
+                  <a
+                    href="https://anketa.prodamus.ru/api/questionnaire/v1/offer/get-pdf?questionnaire_uid=a542b379bd1efd06bca1e92f580e4cad"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:text-cream"
+                  >
+                    Публичная оферта
+                  </a>
                 </div>
               </div>
               <div>
