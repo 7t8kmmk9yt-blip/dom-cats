@@ -1,14 +1,13 @@
-# Тихая квартира — лендинг гайда
+# Дом без кошачьего запаха
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+Продающий лендинг цифрового PDF-гида о том, как понять причины мечения кошки, настроить лоток и пройти пошаговый план на 21 день без наказаний.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+Проект собран на React, Vite и Tailwind CSS. PDF-гайд и превью страниц находятся в `client/public/`.
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+## Команды
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+- `pnpm dev:static` — локальный просмотр статической версии.
+- `pnpm build:static` — production-сборка в `dist/public`.
+- `pnpm check` — проверка TypeScript.
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+Публикация GitHub Pages запускается автоматически после отправки изменений в ветку `main` через `.github/workflows/deploy-pages.yml`.
