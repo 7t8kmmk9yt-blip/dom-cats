@@ -11,3 +11,4 @@
 - `pnpm check` — проверка TypeScript.
 
 Публикация GitHub Pages запускается автоматически после отправки изменений в ветку `main` через `.github/workflows/deploy-pages.yml`.
+
