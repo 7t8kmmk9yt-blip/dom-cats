@@ -1023,6 +1023,10 @@ export default function Home() {
               </div>
             </div>
           </div>
+          <div className="border-b border-cream/10 py-5 text-[11px] leading-relaxed text-cream/50">
+            <div>Исаев Андрей Константинович</div>
+            <div>ИНН 583517592272</div>
+          </div>
           <div className="flex flex-col justify-between gap-3 pt-6 text-[10.5px] text-cream/40 md:flex-row">
             <span>© 2026 «Дом без кошачьего запаха». Все права защищены.</span>
             <span className="max-w-2xl md:text-right">
